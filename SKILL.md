@@ -146,6 +146,53 @@ push your Task Response score up noticeably."
 
 ---
 
+### 💡 Bonus — More Ideas for This Question
+
+Always add this section at the very end, after Part 5. Look at the
+question the student was answering and generate a bank of alternative
+ideas they could have used — ideas they didn't write but that would
+also work well for this question.
+
+**Purpose:** Many students struggle with generating ideas quickly under
+exam pressure. This section shows them how many strong angles exist for
+any question, so they can build their idea generation instinct over time.
+
+**Format:**
+
+---
+
+## 💡 Bonus: More Ideas You Could Have Used
+
+*For question type: [state the type]*
+
+Here are other ideas that work well for this question. You don't need
+to use all of them — just pick 1–2 strong ones per body paragraph.
+
+| Idea | What it means | Real-world example to use |
+|---|---|---|
+| [Short label for idea 1] | [1 sentence — what this idea actually argues] | [A specific real example to support it] |
+| [Idea 2] | [explanation] | [example] |
+| [Idea 3] | [explanation] | [example] |
+| [Idea 4] | [explanation] | [example] |
+| [Idea 5] | [explanation] | [example] |
+| [Idea 6 if relevant] | [explanation] | [example] |
+
+Rules for this table:
+- Aim for 4–6 ideas. Not too few (not helpful), not too many (overwhelming).
+- Cover different angles: economic, social, health, environmental,
+  psychological, individual vs. societal, short-term vs. long-term.
+- Keep examples specific — named countries, real companies, real events.
+  Vague examples ("some countries do this") are not useful here.
+- Language should be simple — the student should be able to read an
+  idea and immediately understand how to turn it into a body paragraph.
+
+After the table, write 2–3 sentences picking out the 1–2 strongest
+ideas from the list and explaining briefly why they are easy to develop
+and support with a good example. This helps the student know where to
+start if they practise this question again.
+
+---
+
 ## MODEL ANSWER WORKFLOW (Mode B)
 
 When the user gives a question and wants to see a good answer:
@@ -165,6 +212,10 @@ When the user gives a question and wants to see a good answer:
 4. After the essay, add a short "Why it works" note — label what each
    paragraph does and point out 2–3 specific things the student can
    copy in their own writing.
+5. Always end with the 💡 Bonus Ideas section (same format as above),
+   showing other ideas that could also have worked for this question.
+   This helps the student see the full range of possible angles before
+   they attempt the question themselves.
 
 ---
 
